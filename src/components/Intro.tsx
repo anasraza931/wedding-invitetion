@@ -222,7 +222,7 @@ export default function Intro({ ready, progress, onOpen }: IntroProps) {
               <span className="mt-2 block font-display text-[1.45rem] leading-tight text-gold-200 [text-shadow:0_2px_10px_rgba(0,0,0,0.45)]">
                 Suhel Khan
                 <span className="mx-1.5 text-gold-500">&amp;</span>
-                Nosheen
+                Noshin Bano
               </span>
               <span className="mt-3 block h-px w-full bg-gradient-to-r from-transparent via-gold-500/70 to-transparent" />
               <span className="mt-3 block text-[10px] uppercase tracking-[0.3em] text-gold-300/80">

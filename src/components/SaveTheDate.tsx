@@ -75,9 +75,9 @@ export default function SaveTheDate() {
   }
 
   function share() {
-    const text = `You're invited! Nikah & Walima of Suhel Khan and Nosheen  — ${DATE_LABEL}, 7:00 PM at ${VENUE.name}, Udaipur.`;
+    const text = `You're invited! Nikah & Walima of Suhel Khan and Noshin  — ${DATE_LABEL}, 7:00 PM at ${VENUE.name}, Udaipur.`;
     if (navigator.share) {
-      navigator.share({ title: "Suhel Khan & Nosheen ", text, url: window.location.href }).catch(() => {});
+      navigator.share({ title: "Suhel Khan & Noshin ", text, url: window.location.href }).catch(() => {});
       return;
     }
     window.open(
@@ -213,7 +213,7 @@ export default function SaveTheDate() {
             </a>
             <a
               href={`https://wa.me/?text=${encodeURIComponent(
-                `You're invited to Suhel Khan & Nosheen's Nikah — ${DATE_LABEL}, ${VENUE.name}, Udaipur.`,
+                `You're invited to Suhel Khan & Noshin's Nikah — ${DATE_LABEL}, ${VENUE.name}, Udaipur.`,
               )}`}
               target="_blank"
               rel="noopener noreferrer"

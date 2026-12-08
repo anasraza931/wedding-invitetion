@@ -3,12 +3,12 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Suhel Khan & Nosheen  · Wedding Invitation",
+  title: "Suhel Khan & Noshin Bano  · Wedding Invitation",
   description:
     "Nikah & Walima — Wednesday, 06 January 2027 · residence, dabok. With love, the Khan family invites you to celebrate with us.",
   keywords: [
     "Suhel Khan",
-    "Nosheen ",
+    "Noshin ",
     "Wedding Invitation",
     "Nikah",
     "Walima",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     "residence",
   ],
   openGraph: {
-    title: "Suhel Khan & Nosheen  · Wedding Invitation",
+    title: "Suhel Khan & Noshin  · Wedding Invitation",
     description: "06 January 2027 · Residence, dabok — you are invited.",
     type: "website",
   },

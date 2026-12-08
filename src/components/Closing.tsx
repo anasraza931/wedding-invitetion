@@ -104,7 +104,7 @@ export default function Closing() {
         </Reveal>
 
         <p className="mt-10 text-[10px] leading-relaxed text-gold-300/35">
-          Made with love for Suhel Khan &amp; Nosheen  · Udaipur, Rajasthan
+          Made with love for Suhel Khan &amp; Noshin  · Udaipur, Rajasthan
           <br />
           Wedding Invitation © 2027
         </p>

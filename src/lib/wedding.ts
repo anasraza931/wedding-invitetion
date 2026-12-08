@@ -9,7 +9,7 @@ export const GROOM = {
 };
 
 export const BRIDE = {
-  name: "Nosheen ",
+  name: "Noshin ",
   parents: "Daughter of Mr.Zahur Hussain & Mrs. Naziya Begum",
 };
 
@@ -191,7 +191,7 @@ export function buildIcs(): string {
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Suhel Khan and Nosheen //Wedding//EN",
+    "PRODID:-//Suhel Khan and Noshin //Wedding//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VTIMEZONE",
@@ -204,11 +204,11 @@ export function buildIcs(): string {
     "END:STANDARD",
     "END:VTIMEZONE",
     "BEGIN:VEVENT",
-    `UID:suhel khan-nosheen-nikah-${Date.now()}@wedding`,
+    `UID:suhel khan-noshin-nikah-${Date.now()}@wedding`,
     `DTSTAMP:${icsDate(new Date().toISOString())}`,
     `DTSTART;TZID=${TIMEZONE}:20270106T193000`,
     `DTEND;TZID=${TIMEZONE}:20270106T233000`,
-    "SUMMARY:Nikah & Walima — Suhel Khan weds Nosheen ",
+    "SUMMARY:Nikah & Walima — Suhel Khan weds Noshin ",
     `LOCATION:${VENUE.full}`,
     "DESCRIPTION:Nikah at 7:30 PM followed by the Grand Walima Reception at 8:30 PM.",
     "BEGIN:VALARM",
@@ -225,7 +225,7 @@ export function buildIcs(): string {
 export function googleCalendarUrl(): string {
   const params = new URLSearchParams({
     action: "TEMPLATE",
-    text: "Nikah & Walima — Suhel Khan weds Nosheen ",
+    text: "Nikah & Walima — Suhel Khan weds Noshin ",
     dates: `${icsDate(WEDDING_ISO)}/${icsDate(WEDDING_END_ISO)}`,
     details:
       "Nikah at 7:30 PM followed by the Grand Walima Reception at 8:30 PM.",
@@ -240,7 +240,7 @@ export function downloadIcs() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = "Suhel Khan-Nosheen -Wedding.ics";
+  a.download = "Suhel Khan-Noshin -Wedding.ics";
   document.body.appendChild(a);
   a.click();
   a.remove();
