@@ -19,9 +19,11 @@ name: "Wedding Residence",
   line2: "Dabok",
   city: " Rajasthan 313024",
   full: "Residence , Dabok, Rajasthan, India",
-  mapsQuery: "Dabok, Rajasthan, India",
-  coords: { lat: 24.6228402,
-  lng: 73.8660119, },
+  mapsQuery: "24.622899,73.865491",
+coords: {
+  lat: 24.622899,
+  lng: 73.865491,
+},
 };
 
 export const MUSIC_VIDEO_ID = "WzlO79d3S8c";
