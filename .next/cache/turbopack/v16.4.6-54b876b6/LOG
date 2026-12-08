@@ -86,3 +86,20 @@ FAM | META SEQ | SST SEQ         | RANGE
   3 | 00000060 | 00000055 SST    | [==================================================================================================] | 000107f4ee94d923-fff9c1964d405b99 (0 MiB, fresh, 129645 bytes, 10759 entries, 0 tombstones)
   2 | 00000061 | 00000056 SST    | [==================================================================================================] | 0005ffee8faa14c0-fffd3208e332fb9e (3 MiB, fresh, 3492461 bytes, 15776 entries, 0 tombstones)
   1 | 00000062 | 00000057 SST    | [==================================================================================================] | 0005ffee8faa14c0-fffd3208e332fb9e (1 MiB, fresh, 1528351 bytes, 22073 entries, 0 tombstones)
+Time 2026-12-08T06:03:45.8730754Z
+Commit 00000070 569 keys in 99ms 68µs 200ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000067 | 00000066 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  1 | 00000068 | 00000064 SST    | [==================================================================================================] | 00382a87aa704f7f-ffe1f5856bfecd9a (0 MiB, fresh, 239538 bytes, 524 entries, 0 tombstones)
+  3 | 00000069 | 00000063 SST    |                                                                     [=====================]          | ae6525031d32365c-e7cc676ccf454f75 (0 MiB, fresh, 69 bytes, 3 entries, 0 tombstones)
+  2 | 00000070 | 00000065 SST    |   [================================================================================================] | 055e69456af48e23-fdaaef2c5e01427f (0 MiB, fresh, 324786 bytes, 41 entries, 0 tombstones)
+  0 | 00000072 | Compaction:
+  0 | 00000072 | MERGE (1 keys):
+  0 | 00000072 | 00000014 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000072 | 00000021 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000072 | 00000035 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000072 | 00000042 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000072 | 00000050 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000072 | 00000058 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000072 | 00000066 INPUT  |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb
+  0 | 00000072 | 00000071 OUTPUT |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (compacted)

@@ -9,7 +9,7 @@ export const GROOM = {
 };
 
 export const BRIDE = {
-  name: "Noshin ",
+  name: "Noshin Bano ",
   parents: "Daughter of Mr.Zahur Hussain & Mrs. Naziya Begum",
 };
 
