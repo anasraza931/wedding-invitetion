@@ -156,3 +156,10 @@ FAM | META SEQ | SST SEQ         | RANGE
     |          | 00000064 00000065 00000072 00000073 00000082 00000083 SST DELETED
     |          | 00000068 00000078 00000086 META DELETED
     |          | 00000070 00000077 00000087 META DELETED
+Time 2026-12-08T06:27:22.0679677Z
+Commit 00000100 561 keys in 31ms 577µs 400ns
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000097 | 00000096 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  3 | 00000098 | 00000093 SST    |                               [=============================================]                        | 4ebc59680fac2925-c3e4c6aebdd4b405 (0 MiB, fresh, 69 bytes, 3 entries, 0 tombstones)
+  2 | 00000099 | 00000094 SST    |   [================================================================================================] | 055e69456af48e23-fdaaef2c5e01427f (0 MiB, fresh, 326041 bytes, 42 entries, 0 tombstones)
+  1 | 00000100 | 00000095 SST    | [==================================================================================================] | 00382a87aa704f7f-ffe1f5856bfecd9a (0 MiB, fresh, 239624 bytes, 515 entries, 0 tombstones)
