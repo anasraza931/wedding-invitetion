@@ -160,7 +160,7 @@ export default function HeroArch({ active }: { active: boolean }) {
               style={{ animationDelay: "4s" }}
             >
               request the honour of your presence at the{" "}
-              <span className="font-display italic text-wine-600">Nikah &amp; Walima</span> 
+              <span className="font-display italic text-wine-600">Walima</span> 
               
             </p>
 

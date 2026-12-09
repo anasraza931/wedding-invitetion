@@ -1,4 +1,16 @@
-{"timestamp":"00:00:02.507","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:17.968","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:01:48.331","source":"Server","level":"LOG","message":"✓ Compiled in 144ms"}
-{"timestamp":"00:02:03.394","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:51.211","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:54.595","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:01:10.650","source":"Server","level":"ERROR","message":"⨯ \"upstream image\" \"https://images.pexels.com/photos/33658452/pexels-photo-33658452.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1600&fit=crop\" \"hostname resolved to private IP\" \"[\\\"64:ff9b::6812:42dc\\\",\\\"64:ff9b::6812:43dc\\\"]\" \"If this is expected and you understand SSRF risk, use images.dangerouslyAllowLocalIP = true to continue.\""}
+{"timestamp":"00:01:11.361","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:02:46.817","source":"Server","level":"LOG","message":"✓ Compiled in 1381ms"}
+{"timestamp":"00:04:07.033","source":"Server","level":"LOG","message":"✓ Compiled in 292ms"}
+{"timestamp":"00:04:10.751","source":"Server","level":"LOG","message":"✓ Compiled in 95ms"}
+{"timestamp":"00:04:11.822","source":"Server","level":"LOG","message":"✓ Compiled in 79ms"}
+{"timestamp":"00:05:53.918","source":"Server","level":"LOG","message":"✓ Compiled in 121ms"}
+{"timestamp":"00:05:56.484","source":"Server","level":"LOG","message":"✓ Compiled in 40ms"}
+{"timestamp":"00:05:59.532","source":"Server","level":"LOG","message":"✓ Compiled in 48ms"}
+{"timestamp":"00:06:04.367","source":"Server","level":"LOG","message":"✓ Compiled in 51ms"}
+{"timestamp":"00:06:06.042","source":"Server","level":"LOG","message":"✓ Compiled in 41ms"}
+{"timestamp":"00:06:09.390","source":"Server","level":"LOG","message":"✓ Compiled in 41ms"}
+{"timestamp":"00:06:12.070","source":"Server","level":"LOG","message":"✓ Compiled in 41ms"}
+{"timestamp":"00:06:16.482","source":"Server","level":"LOG","message":"✓ Compiled in 42ms"}

@@ -138,7 +138,7 @@ export const FESTIVITIES: Festivity[] = [
     day: "Wednesday",
     date: "06 January 2027",
     time: "7:30 PM",
-    place: "Residence",
+    place: "K.G.N. Garden Dabok",
     accent: "#f7e6a8",
     image: IMG.reception,
     note: "Join us for an evening of celebration, dinner and blessings.",
@@ -210,13 +210,13 @@ export function buildIcs(): string {
     `DTSTAMP:${icsDate(new Date().toISOString())}`,
     `DTSTART;TZID=${TIMEZONE}:20270106T193000`,
     `DTEND;TZID=${TIMEZONE}:20270106T233000`,
-    "SUMMARY:Nikah & Walima — Suhel Khan weds Noshin ",
+    "SUMMARY:Walima — Suhel Khan weds Noshin ",
     `LOCATION:${VENUE.full}`,
-    "DESCRIPTION:Nikah at 7:30 PM followed by the Grand Walima Reception at 8:30 PM.",
+    "DESCRIPTION:Walima at 7:30 PM followed by the Grand Walima Reception at 8:30 PM.",
     "BEGIN:VALARM",
     "TRIGGER:-P1D",
     "ACTION:DISPLAY",
-    "DESCRIPTION:Tomorrow is the Nikah!",
+    "DESCRIPTION:Tomorrow is the Walima!",
     "END:VALARM",
     "END:VEVENT",
     "END:VCALENDAR",
@@ -227,10 +227,10 @@ export function buildIcs(): string {
 export function googleCalendarUrl(): string {
   const params = new URLSearchParams({
     action: "TEMPLATE",
-    text: "Nikah & Walima — Suhel Khan weds Noshin ",
+    text: "Walima — Suhel Khan weds Noshin ",
     dates: `${icsDate(WEDDING_ISO)}/${icsDate(WEDDING_END_ISO)}`,
     details:
-      "Nikah at 7:30 PM followed by the Grand Walima Reception at 8:30 PM.",
+      "Walima at 7:30 PM followed by the Grand Walima Reception at 8:30 PM.",
     location: VENUE.full,
     ctz: TIMEZONE,
   });

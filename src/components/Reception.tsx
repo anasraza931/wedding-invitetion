@@ -86,7 +86,7 @@ export default function Reception() {
               <div className="relative px-6 pb-7 pt-5 text-center">
                 <RingsIcon className="mx-auto size-7 text-gold-400" />
                 <p className="mt-3 font-display text-[1.55rem] leading-tight text-gilt-dark">
-                 Dinner 8:30 PM
+                 Dinner 7:30 PM
                 </p>
                 <div className="gold-rule mx-auto my-4 w-28" />
 

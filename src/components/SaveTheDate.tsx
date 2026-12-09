@@ -75,7 +75,7 @@ export default function SaveTheDate() {
   }
 
   function share() {
-    const text = `You're invited! Nikah & Walima of Suhel Khan and Noshin Bano  — ${DATE_LABEL}, 7:00 PM at ${VENUE.name}, Udaipur.`;
+    const text = `You're invited! Walima of Suhel Khan and Noshin Bano  — ${DATE_LABEL}, 7:00 PM at ${VENUE.name}, Udaipur.`;
     if (navigator.share) {
       navigator.share({ title: "Suhel Khan & Noshin bano ", text, url: window.location.href }).catch(() => {});
       return;
